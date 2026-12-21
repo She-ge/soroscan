@@ -20,6 +20,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
+    "Typing :: Typed",
 ]
 dependencies = [
     "cryptography>=41.0",
@@ -50,6 +51,9 @@ soroscan = "soroscan.cli:main"
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["soroscan*"]
+
+[tool.setuptools.package-data]
+soroscan = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
